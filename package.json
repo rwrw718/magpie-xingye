@@ -1,0 +1,34 @@
+{
+  "name": "magpie-xingye",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "description": "Magpie provider plugin for 星野 (com.xingye.app): phone-code login, roleplay chat via msync send + connection WS receive.",
+  "files": [
+    "index.mjs",
+    "lib",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "xingye",
+    "星野",
+    "minimax",
+    "roleplay"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/rwrw718/magpie-xingye",
+  "engines": {
+    "magpie": ">=0.1.1340",
+    "node": ">=20"
+  },
+  "magpie": {
+    "name": "星野",
+    "summary": {
+      "zh": "星野（com.xingye.app，MiniMax 角色扮演 App）：手机验证码登录，自建 msync 协议发送、connection WebSocket 接收 AI 回复，每个角色即一个模型。",
+      "en": "Xingye (com.xingye.app): phone-code login; native msync send + connection WebSocket receive; each character is a model."
+    },
+    "maxConcurrency": 1
+  }
+}

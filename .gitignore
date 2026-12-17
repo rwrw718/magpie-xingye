@@ -1,0 +1,10 @@
+# 旧版本的内置指纹（仅 scripts/migrate-device-local.mjs 一次性迁移时读），绝不入库
+lib/device.local.json
+# 开发时的备份文件
+*.bak
+*.bak.*
+node_modules/
+*.log
+.DS_Store
+accounts.json
+apikey.json
