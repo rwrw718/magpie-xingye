@@ -80,7 +80,7 @@ magpie-xingye/
 
 ## 使用
 
-1. Magpie 里安装本插件（切到设备 `~/.config/magpie/local/magpie-xingye` 并 `plugins/add`）。
+1. Magpie 里从 GitHub 仓库安装本插件：`github:rwrw718/magpie-xingye`（插件页填入该地址，或命令行 `magpie plugin add github:rwrw718/magpie-xingye`）；更新同样从该仓库拉取（`bun update magpie-xingye` 或插件页更新），不再依赖设备本地目录。
 2. 登录方式只有**一个「手机号登录」**：
    - 第一次点「登录」（验证码留空）→ 只发短信；
    - 收到短信后填入验证码，再点一次「登录」→ 完成登录（60 秒内不会重复发码）。
@@ -94,7 +94,7 @@ magpie-xingye/
 - **令牌自动续期**：`auth_token` 只有 7 天，插件会在剩余 <10 分钟时自动调 `refresh_auth_token`，
   遇到 `1101010121` 还能续一次并重试；`refresh_token`（92 天）**不会被轮换**，所以插件与 App 可以各自续期。
   只有 refresh_token 也过期/被撤销时才需要重新登录。
-- **不要在同一账号上做「刷新令牌」实验**：`refresh_auth_token` 会同时轮换两枚令牌，刷一次就把插件挤掉一次。
+- **不要在同一账号上做「刷新令牌」实验**：`refresh_auth_token` 会换新 `auth_token`（`refresh_token` 不轮换），要用就在设备插件里正常续期。
 
 ## 已知限制 / 待真机登录后校验
 
